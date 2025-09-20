@@ -17,8 +17,8 @@ const MoodSongs = ({ externalFilter = 'all', mood }) => {
       try {
         const q = (mood && mood !== 'all') ? mood : filter;
         const url = q && q !== 'all'
-          ? `http://localhost:3000/api/songs?mood=${encodeURIComponent(q)}`
-          : `http://localhost:3000/api/songs`;
+          ? `https://moody-musicplayer.onrender.com/api/songs?mood=${encodeURIComponent(q)}`
+          : `https://moody-musicplayer.onrender.com/api/songs`;
         const response = await fetch(url);
         const data = await response.json();
         console.log('[Songs] Fetched songs:', data);
